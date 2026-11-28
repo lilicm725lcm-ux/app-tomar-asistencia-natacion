@@ -1,0 +1,54 @@
+:root {
+  --fondo: #f4f7fa; --panel: #ffffff; --texto: #13212e; --suave: #5b6b7a; --borde: #dbe3ea;
+  --primario: #0b5c8a; --primario-osc: #08476b; --ok: #1d7a45; --ok-fondo: #e3f4ea;
+  --alerta: #a35a00; --alerta-fondo: #fdf1e0; --error: #b3261e; --error-fondo: #fbe7e6;
+  --info-fondo: #e6f1f8;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fondo); color: var(--texto); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+a { color: var(--primario); }
+h1 { font-size: 1.45rem; margin: 0 0 1rem; }
+h2 { font-size: 1.1rem; margin: 1.5rem 0 .75rem; }
+.contenedor { max-width: 1150px; margin: 0 auto; padding: 1rem; }
+.barra { background: var(--primario); color: #fff; }
+.barra .contenedor { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem 1.25rem; padding-top: .7rem; padding-bottom: .7rem; }
+.barra a { color: #fff; text-decoration: none; opacity: .9; }
+.barra a:hover { opacity: 1; text-decoration: underline; }
+.barra .marca { font-weight: 700; margin-right: auto; opacity: 1; }
+.barra form { margin: 0; }
+.panel { background: var(--panel); border: 1px solid var(--borde); border-radius: 10px; padding: 1rem; margin-bottom: 1rem; }
+.grid { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.kpi { background: var(--panel); border: 1px solid var(--borde); border-radius: 10px; padding: .85rem 1rem; }
+.kpi b { display: block; font-size: 1.6rem; }
+.kpi span { color: var(--suave); font-size: .85rem; }
+label { display: block; font-size: .85rem; color: var(--suave); margin-bottom: .2rem; }
+input, select, textarea { width: 100%; padding: .55rem .6rem; border: 1px solid var(--borde); border-radius: 7px; font: inherit; background: #fff; }
+.campos { display: grid; gap: .75rem; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); margin-bottom: .75rem; }
+.dias { display: flex; flex-wrap: wrap; gap: .5rem 1rem; }
+.dias label { display: flex; gap: .3rem; align-items: center; color: var(--texto); font-size: .95rem; }
+.dias input { width: auto; }
+button, .boton { display: inline-block; border: 0; border-radius: 7px; padding: .5rem .9rem; font: inherit; cursor: pointer; background: var(--primario); color: #fff; text-decoration: none; }
+button:hover, .boton:hover { background: var(--primario-osc); }
+button.sec, .boton.sec { background: #fff; color: var(--primario); border: 1px solid var(--primario); }
+button.peligro { background: var(--error); }
+button.chico { padding: .25rem .55rem; font-size: .85rem; }
+.acciones { display: flex; flex-wrap: wrap; gap: .4rem; align-items: center; }
+.acciones form { margin: 0; }
+.tabla { width: 100%; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; background: var(--panel); }
+th, td { text-align: left; padding: .5rem .6rem; border-bottom: 1px solid var(--borde); vertical-align: top; }
+th { font-size: .8rem; text-transform: uppercase; letter-spacing: .02em; color: var(--suave); background: #f8fafc; }
+.etq { display: inline-block; padding: .1rem .5rem; border-radius: 999px; font-size: .8rem; background: var(--info-fondo); color: var(--primario-osc); white-space: nowrap; }
+.etq.presente, .etq.abierta, .etq.abierto, .etq.inscrito { background: var(--ok-fondo); color: var(--ok); }
+.etq.tarde, .etq.excusa, .etq.borrador, .etq.cerrado, .etq.cerrada { background: var(--alerta-fondo); color: var(--alerta); }
+.etq.ausente, .etq.cancelado { background: var(--error-fondo); color: var(--error); }
+.msg { padding: .7rem 1rem; border-radius: 8px; margin-bottom: 1rem; }
+.msg.ok { background: var(--ok-fondo); color: var(--ok); }
+.msg.error { background: var(--error-fondo); color: var(--error); }
+.suave { color: var(--suave); font-size: .9rem; }
+.tarjetas { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); }
+.fila-horario { display: flex; justify-content: space-between; gap: .75rem; align-items: center; padding: .6rem 0; border-top: 1px solid var(--borde); flex-wrap: wrap; }
+.login { max-width: 430px; margin: 3rem auto; }
+.pestanas { display: flex; gap: .5rem; margin-bottom: 1rem; }
+.pestanas button { flex: 1; }
+details summary { cursor: pointer; color: var(--primario); }
